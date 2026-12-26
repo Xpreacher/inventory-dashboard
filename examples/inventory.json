@@ -1,0 +1,6 @@
+[
+  {"name": "Studio laptop", "type": "Hardware", "version": "Gen 2", "notes": "Example device"},
+  {"name": "Python", "type": "Software", "version": "3.12", "notes": "Example runtime"},
+  {"name": "External monitor", "type": "Hardware", "version": "27 inch", "notes": "Example display"},
+  {"name": "Project notes", "type": "Other", "version": "", "notes": "Example resource"}
+]
